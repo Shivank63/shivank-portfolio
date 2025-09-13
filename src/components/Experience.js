@@ -1,12 +1,32 @@
 import "./Experience.css"
 
 const experiences = [
+
+{
+  title: "MERN Stack Developer",
+  company: "Ryt Click Technology, Lucknow",
+  period: "June 2025 - August 2025",
+  description: `
+  Worked on multiple web solutions during at Ryt Click Technology.
+  Developed and deployed fully responsive web applications, including:
+   An e-commerce shopping website with product catalog, cart, and secure checkout.
+   A digital marketing website with service showcase, lead forms, and analytics integration.
+   A podcast website with audio streaming, subscription, and episode management.
+   A real estate website featuring property listings, filters, and booking requests.
+  Built interactive UIs using React.js, Tailwind CSS, and responsive design principles.
+  Designed RESTful APIs and integrated databases using Node.js, Express.js, and MongoDB.
+  Worked with third-party APIs for payments, authentication, and email automation.
+  Used Git/GitHub for version control and collaborated in Agile sprints with daily stand-ups.
+  `,
+  type: "work",
+},
+
   {
-    title: "Web Development Intern",
+    title: "MERN Stack Developer",
     company: "Soltioneers Infotech PVT LTD, Lucknow",
     period: "Oct 2024 - March 2025",
     description: `
-    Gained hands-on experience as a Web Development Intern at Soltioneers Infotech PVT LTD, working on real-world projects with the MERN stack.
+    Gained hands-on experience as a Web Development I at Soltioneers Infotech PVT LTD, working on real-world projects with the MERN stack.
     Contributed to a MERN stack project, developing both frontend and backend features.
     Built user-friendly interfaces using React.js, HTML, CSS, and Tailwind CSS.
     Developed backend APIs and database schemas using Node.js, Express.js, and MongoDB.

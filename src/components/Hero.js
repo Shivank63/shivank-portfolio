@@ -18,7 +18,7 @@ function Hero() {
               Hi, I'm <span className="highlight">Shivank Verma</span>
             </h1>
 
-            <h2>MERN Stack Developer | React & JavaScript Enthusiast</h2>
+            <h2>MERN Stack Developer | Web & Software Development</h2>
 
             <ul className="hero-points">
               <li>✅ Strong in <strong>MERN Stack</strong> – MongoDB, Express.js, React.js, Node.js</li>
